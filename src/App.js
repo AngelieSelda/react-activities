@@ -1,24 +1,27 @@
-import logo from './logo.svg';
+import Button from './component/Button.jsx';
+import Card from './component/ui/Card';
+import Counter from './component/ui/Counter';
+import Form from './component/ui/Form';
+import List from './component/ui/List';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <h1>Helloo React</h1>
+      <Button />
+      <Card 
+        name="PJ" 
+        description="This is me" 
+      />
+      <Card 
+        name="Angelie" 
+        description="This is my friend" 
+      />
+      <Counter />
+      <Form />
+      <List />
+    </>
   );
 }
 
